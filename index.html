@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sarah Rashid is a self-taught Afghan visual artist based in Kabul, working across realistic drawing and photography.">
+  <meta name="theme-color" content="#f5f2ec">
+  <title>Sarah Rashid — Visual Artist</title>
+  <style>
+    :root {
+      --paper: #f5f2ec; --ink: #22211f; --muted: #77736d;
+      --line: #d9d4ca; --accent: #8b4c36; --white: #fffefa;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: Arial, Helvetica, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); }
+    a { color: inherit; text-decoration: none; }
+    a:hover { color: var(--accent); }
+    .wrap { width: min(1160px, calc(100% - 48px)); margin: 0 auto; }
+    header { position: sticky; top: 0; z-index: 10; background: rgba(245,242,236,.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { font-family: var(--serif); font-size: 23px; letter-spacing: .02em; white-space: nowrap; }
+    nav { display: flex; flex-wrap: wrap; gap: 20px; font-size: 11px; text-transform: uppercase; letter-spacing: .13em; color: #625e58; }
+    .hero { padding: 100px 0 86px; border-bottom: 1px solid var(--line); }
+    .eyebrow { color: var(--accent); font-size: 11px; letter-spacing: .2em; text-transform: uppercase; }
+    h1 { font: 400 clamp(56px, 10vw, 116px)/.95 var(--serif); letter-spacing: -.055em; margin: 24px 0; max-width: 900px; }
+    .hero-sub { max-width: 650px; color: #5d5953; font: 400 clamp(18px, 2.3vw, 24px)/1.55 var(--serif); }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 26px; margin-top: 48px; color: var(--muted); font-size: 10px; text-transform: uppercase; letter-spacing: .15em; }
+    section { padding: 82px 0; border-bottom: 1px solid var(--line); }
+    .section-head { display: grid; grid-template-columns: 1fr 2fr; gap: 36px; margin-bottom: 38px; }
+    .section-no { color: var(--accent); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; }
+    h2 { font: 400 clamp(36px, 5vw, 58px)/1.05 var(--serif); letter-spacing: -.035em; margin: 0; }
+    .lead { font: 400 21px/1.6 var(--serif); max-width: 760px; color: #4e4a44; margin: 0; }
+    .body-copy { max-width: 760px; color: #5d5953; font-size: 15px; line-height: 1.9; }
+    .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .art-card { min-width: 0; }
+    .art-placeholder { aspect-ratio: 4 / 5; background: #e8e3d9; border: 1px solid #d7d0c5; display: flex; align-items: center; justify-content: center; padding: 24px; text-align: center; color: #8b8378; }
+    .art-placeholder span { max-width: 180px; font: italic 16px/1.5 var(--serif); }
+    .art-card h3 { font: 400 21px var(--serif); margin: 13px 0 5px; }
+    .art-card p { color: var(--muted); font-size: 10px; letter-spacing: .13em; text-transform: uppercase; margin: 0; }
+    .note { margin-top: 24px; padding: 16px 18px; border-left: 2px solid var(--accent); color: var(--muted); font-size: 12px; line-height: 1.7; }
+    .practice-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+    .materials { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px; }
+    .materials span { border: 1px solid var(--line); padding: 9px 12px; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+    .cv-list { border-top: 1px solid var(--line); }
+    .cv-row { display: grid; grid-template-columns: 190px 1fr; gap: 28px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+    .cv-row strong { font-size: 10px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+    .cv-row p { margin: 0; font: 17px/1.6 var(--serif); }
+    .contact { background: #e9e4da; padding: 70px 0; }
+    .contact h2 { max-width: 720px; }
+    .contact-line { margin-top: 30px; display: flex; flex-wrap: wrap; gap: 24px; color: #5d5953; font-size: 14px; }
+    footer { padding: 24px 0 38px; display: flex; justify-content: space-between; gap: 16px; color: var(--muted); font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 32px, 600px); }
+      .nav { align-items: flex-start; flex-direction: column; padding: 18px 0; gap: 14px; }
+      nav { gap: 12px 16px; font-size: 9px; }
+      .hero { padding: 72px 0 62px; }
+      section { padding: 62px 0; }
+      .section-head, .practice-grid { grid-template-columns: 1fr; gap: 18px; }
+      .gallery { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+      .cv-row { grid-template-columns: 1fr; gap: 8px; }
+      footer { flex-direction: column; }
+    }
+    @media (max-width: 420px) { .gallery { grid-template-columns: 1fr 1fr; } .art-placeholder { aspect-ratio: 3 / 4; } }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">Sarah Rashid</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#culture">Afghan Culture</a><a href="#faces">Faces</a>
+      <a href="#practice">Practice</a><a href="#cv">CV</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+  <div class="wrap hero">
+    <div class="eyebrow">Afghan visual artist · Kabul, Afghanistan</div>
+    <h1>Looking closely.<br>Remembering through images.</h1>
+    <p class="hero-sub">A practice across photography and realistic drawing, attentive to Afghan cultural memory, everyday life and the details through which people and places are remembered.</p>
+    <div class="hero-meta"><span>Photography</span><span>Drawing</span><span>Soot · Charcoal · Graphite</span></div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><div class="section-no">01 / About</div><h2>Sarah Rashid</h2></div>
+      <p class="lead">Sarah Rashid is a self-taught Afghan visual artist based in Kabul. Working across realistic drawing and photography, her practice explores Afghan cultural memory, everyday life, human stories and the details through which people and places are remembered.</p>
+      <p class="body-copy">Her work includes portraits, domestic spaces, traditional clothing, streets, objects and scenes of ordinary life. She is interested in how close visual observation and photographic documentation can preserve experiences and cultural details that might otherwise go unnoticed.</p>
+    </div>
+  </section>
+
+  <section id="culture">
+    <div class="wrap">
+      <div class="section-head"><div class="section-no">02 / Selected work</div><h2>Afghan Culture</h2></div>
+      <div class="gallery">
+        <article class="art-card"><div class="art-placeholder"><span>Artwork photograph to be added</span></div><h3>The Door</h3><p>Drawing</p></article>
+        <article class="art-card"><div class="art-placeholder"><span>Artwork photograph to be added</span></div><h3>The Blind Men’s House</h3><p>Drawing</p></article>
+        <article class="art-card"><div class="art-placeholder"><span>Artwork photograph to be added</span></div><h3>The Lane</h3><p>Drawing</p></article>
+        <article class="art-card"><div class="art-placeholder"><span>Artwork photograph to be added</span></div><h3>The Kitchen</h3><p>Drawing</p></article>
+        <article class="art-card"><div class="art-placeholder"><span>Artwork photograph to be added</span></div><h3>Everyday Life</h3><p>Photography and drawing</p></article>
+        <article class="art-card"><div class="art-placeholder"><span>Artwork photograph to be added</span></div><h3>Domestic Details</h3><p>Photography and drawing</p></article>
+      </div>
+      <p class="note">The image spaces are temporary. Replace them with photographs of the original artworks before publishing the finished portfolio.</p>
+    </div>
+  </section>
+
+  <section id="faces">
+    <div class="wrap">
+      <div class="section-head"><div class="section-no">03 / Selected work</div><h2>Faces</h2></div>
+      <div class="gallery">
+        <article class="art-card"><div class="art-placeholder"><span>Portrait photograph to be added</span></div><h3>The Children</h3><p>Drawing</p></article>
+        <article class="art-card"><div class="art-placeholder"><span>Portrait photograph to be added</span></div><h3>The Barber</h3><p>Drawing</p></article>
+        <article class="art-card"><div class="art-placeholder"><span>Portrait photograph to be added</span></div><h3>The Cameraman</h3><p>Drawing</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="practice">
+    <div class="wrap">
+      <div class="section-head"><div class="section-no">04 / Artistic practice</div><h2>From observation to material memory</h2></div>
+      <div class="practice-grid">
+        <div>
+          <p class="lead">Photography and drawing are equally important to the practice.</p>
+          <p class="body-copy">Images develop through close observation and photographic documentation. Selected subjects are translated into detailed drawings, with attention to texture, light, atmosphere and the small features that give a place or person its presence.</p>
+        </div>
+        <div>
+          <p class="body-copy">The material practice includes soot associated with traditional Afghan household fires, alongside charcoal, graphite, pencil and white pencil. Soot connects the physical substance of the work to domestic life, place and cultural memory: a residue of everyday life transformed into a means of recording it.</p>
+          <div class="materials"><span>Soot</span><span>Charcoal</span><span>Graphite</span><span>Pencil</span><span>White pencil</span><span>Photography</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cv">
+    <div class="wrap">
+      <div class="section-head"><div class="section-no">05 / Curriculum vitae</div><h2>Selected information</h2></div>
+      <div class="cv-list">
+        <div class="cv-row"><strong>Profile</strong><p>Self-taught Afghan visual artist based in Kabul, working across realistic drawing and photography.</p></div>
+        <div class="cv-row"><strong>Independent practice</strong><p>2019–present · Self-directed artistic development and practice.</p></div>
+        <div class="cv-row"><strong>Selected programme</strong><p>IN FLUX · Yellow Cube Gallery, Paris, France. Selected artist for the December 2026–January 2027 programme.</p></div>
+        <div class="cv-row"><strong>Education</strong><p>Self-taught artist; independent artistic study and practice.</p></div>
+        <div class="cv-row"><strong>Mediums</strong><p>Realistic drawing, photography, soot, charcoal, graphite, pencil, white pencil and mixed dry media.</p></div>
+      </div>
+      <p class="note">This is a concise web CV. Add confirmed exhibition history, education details and language proficiency only when you are ready to verify the exact wording.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="section-no">06 / Contact</div>
+      <h2>For exhibitions, residencies and professional enquiries.</h2>
+      <div class="contact-line"><span>Kabul, Afghanistan</span><a href="mailto:sarahrashidartist@yahoo.com">sarahrashidartist@yahoo.com</a></div>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>© <span id="year"></span> Sarah Rashid</span><span>Visual artist · Photography & drawing</span></footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
